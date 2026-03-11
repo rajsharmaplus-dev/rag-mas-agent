@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+.env
+
+# Project Specific
+data/chroma_db/
+logs/traces.jsonl
+
+# OS
+.DS_Store
